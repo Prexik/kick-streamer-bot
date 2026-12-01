@@ -2,6 +2,27 @@
 
 Kickbot is a self-hosted bot and community website for Kick streamers. It connects a broadcaster account and a separate bot account, reads the configured channel's chat and events, and provides an administration dashboard, a public points leaderboard, community features, and OBS overlays.
 
+## Support the project
+
+Kickbot is free to use. If you would like to support its development, you can use either option below. Support is voluntary and does not unlock paid features.
+
+<table>
+  <tr>
+    <td valign="middle">
+      <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_donations&amp;business=prexik605%40icloud.com&amp;currency_code=EUR&amp;item_name=Kickbot%20development%20support">
+        <img alt="Support Kickbot development with PayPal" src="https://img.shields.io/badge/Support%20with-PayPal-00457C?logo=paypal&amp;logoColor=white">
+      </a>
+    </td>
+    <td>
+      <img alt="Revolut support QR code" src="assets/revolut-support-qr.png" width="550">
+    </td>
+  </tr>
+</table>
+
+## Report bugs and request features
+
+Found a bug or have an idea for an improvement? [Open a GitHub issue](https://github.com/Prexik/kick-streamer-bot/issues/new/choose) and choose **Bug report** or **Feature request**. Search existing issues first to avoid duplicates. Include steps to reproduce a bug and the Kickbot version, operating system, and relevant logs. Remove passwords, OAuth credentials, tokens, cookies, and personal data before posting. Never attach your `.env` file or database.
+
 
 
 ## Features
@@ -134,17 +155,3 @@ Then install any changed dependencies and restart the service. Detailed steps an
 ## License
 
 Kickbot is distributed under the MIT License. See [LICENSE](LICENSE).
-
-## Support the project
-
-Kickbot is free to use. If you would like to support its development, you can use either option below. Support is voluntary and does not unlock paid features.
-
-<p>
-  <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_donations&amp;business=prexik605%40icloud.com&amp;currency_code=EUR&amp;item_name=Kickbot%20development%20support">
-    <img alt="Support Kickbot development with PayPal" src="https://img.shields.io/badge/Support%20with-PayPal-00457C?logo=paypal&amp;logoColor=white">
-  </a>
-</p>
-
-Or scan the Revolut QR code:
-
-![Revolut support QR code](assets/revolut-support-qr.png)
