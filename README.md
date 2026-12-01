@@ -14,7 +14,7 @@ Kickbot is free to use. If you would like to support its development, you can us
       </a>
     </td>
     <td>
-      <img alt="Revolut support QR code" src="assets/revolut-support-qr.png" width="550">
+      <img alt="Revolut support QR code" src="assets/revolut-support-qr.png" width="220">
     </td>
   </tr>
 </table>
